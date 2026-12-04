@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-body: "Public Sans", system-ui, -apple-system, sans-serif;
+    --sky-start: #38bdf8;
+    --sky-mid: #0284c7;
+    --sky-deep: #0369a1;
+  }
+
+  html {
+    font-family: var(--font-body);
+    color: #0f172a;
+    background-color: #f8fafc;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p, li {
+    line-height: 1.65;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #0284c7;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Light-Blue Gradient Surfaces & Buttons */
+.bg-sky-wash {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 48%, #f8fafc 100%);
+}
+
+.bg-sky-band {
+  background: linear-gradient(120deg, #0c4a6e 0%, #0369a1 52%, #0284c7 100%);
+}
+
+.btn-sky-gradient {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 52%, #0369a1 100%);
+  color: #ffffff;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-sky-gradient:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.btn-sky-gradient:active {
+  transform: translateY(0);
+}
+
+.link-prose {
+  color: #0369a1;
+  text-decoration: underline;
+  text-decoration-color: rgba(2, 132, 199, 0.38);
+  text-underline-offset: 3px;
+  font-weight: 500;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.link-prose:hover {
+  color: #0c4a6e;
+  text-decoration-color: #0c4a6e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-sky-gradient {
+    transition: none;
+  }
+  .btn-sky-gradient:hover {
+    transform: none;
+  }
+}

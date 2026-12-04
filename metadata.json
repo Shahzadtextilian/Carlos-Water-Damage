@@ -1,0 +1,8 @@
+{
+  "name": "Lexington Water Damage Restoration",
+  "description": "24/7 water damage restoration referral and emergency dispatch service connecting Lexington, KY homeowners and businesses with local extraction, drying, and flood cleanup providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
