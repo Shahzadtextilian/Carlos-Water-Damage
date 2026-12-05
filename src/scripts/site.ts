@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (phoneDigits.length < 10) {
-        errorRegion.textContent = 'Please enter a valid 10-digit phone number, or call (650) 111-1111 directly for immediate help.';
+        errorRegion.textContent = 'Please enter a valid 10-digit phone number, or call (877) 959-4330 directly for immediate help.';
         errorRegion.classList.remove('hidden');
         phoneInput?.focus();
         return;
@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <p class="font-semibold text-sky-950">Callback request recorded for ${escapeHtml(nameVal)}</p>
         <p class="mt-1 text-sm text-slate-700">
           Topic: <strong>${escapeHtml(selectedIssue)}</strong>. For active standing water or an ongoing leak, please call
-          <a href="tel:+16501111111" class="link-prose tabular-nums">(650) 111-1111</a> directly so your call can be routed to an available local restoration provider right away.
+          <a href="tel:+18779594330" class="link-prose tabular-nums">(877) 959-4330</a> directly so your call can be routed to an available local restoration provider right away.
         </p>
       `;
       statusRegion.classList.remove('hidden');
