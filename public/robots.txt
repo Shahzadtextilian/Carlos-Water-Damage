@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.waterdamagerestorationcarlos.com/sitemap.xml
+Sitemap: https://www.waterdamagerestorationsancarlos.com/sitemap.xml
