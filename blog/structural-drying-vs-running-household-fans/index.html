@@ -100,7 +100,7 @@
     <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-sm">
       <div class="mx-auto flex h-14 md:h-16 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6">
         <a href="/" class="flex items-center gap-2.5 text-sm sm:text-base font-bold tracking-tight text-slate-950 whitespace-nowrap shrink-0 font-display">
-          <img src="/favicon.png" alt="" width="36" height="36" class="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-md object-contain" />
+          <picture class="contents"><source srcset="/favicon.webp" type="image/webp" /><img src="/favicon.png" alt="" width="36" height="36" class="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-md object-contain" decoding="async" /></picture>
           <span>Carlos Water Damage Restoration</span>
         </a>
         <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
@@ -151,15 +151,11 @@
       <article class="py-12 sm:py-14 bg-white border-b border-slate-200/70">
         <div class="mx-auto max-w-4xl px-4 sm:px-6 space-y-8 text-base text-slate-700 leading-relaxed">
           <figure class="overflow-hidden rounded-xl border border-slate-200 bg-sky-50">
-            <img
-              src="/src/assets/images/service_water_extraction_1796401340097.jpg"
-              alt="Industrial air movers and dehumidifiers drying hardwood and drywall surfaces in a residence"
-              width="1280"
-              height="720"
-              loading="eager"
-              referrerpolicy="no-referrer"
-              class="w-full h-auto object-cover aspect-[16/9]"
-            />
+            <picture class="block w-full h-full">
+                  <source srcset="/src/assets/images/service_water_extraction_1796401340097.avif" type="image/avif" />
+                  <source srcset="/src/assets/images/service_water_extraction_1796401340097.webp" type="image/webp" />
+                  <img src="/src/assets/images/service_water_extraction_1796401340097.webp" alt="Industrial air movers and dehumidifiers drying hardwood and drywall surfaces in a residence" width="1280" height="720" loading="eager" referrerpolicy="no-referrer" class="w-full h-auto object-cover aspect-[16/9]" decoding="async" fetchpriority="high" />
+                </picture>
             <figcaption class="px-4 py-3 text-xs text-slate-600 bg-slate-50 border-t border-slate-200">
               Controlled airflow works together with dehumidification so evaporated water vapor is removed from the indoor air rather than absorbed into nearby walls.
             </figcaption>
