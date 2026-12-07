@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /assets/aistudio/
 
 Sitemap: https://www.waterdamagerestorationsancarlos.com/sitemap.xml
