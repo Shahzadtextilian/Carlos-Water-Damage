@@ -1,0 +1,4 @@
+Reason,Source,Validation,Pages
+Page with redirect,Website,Failed,14
+"Duplicate, Google chose different canonical than user",Google systems,Failed,1
+Crawled - currently not indexed,Google systems,Passed,0
