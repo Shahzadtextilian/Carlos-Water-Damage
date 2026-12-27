@@ -28,6 +28,38 @@ export default defineConfig(() => {
           if (fs.existsSync(distAiStudio)) {
             fs.rmSync(distAiStudio, {recursive: true, force: true});
           }
+
+          // Inline compiled CSS bundle into built HTML pages to eliminate render-blocking CSS
+          const assetsDir = path.resolve(distDir, 'assets');
+          if (fs.existsSync(assetsDir)) {
+            const assetFiles = fs.readdirSync(assetsDir);
+            const cssFile = assetFiles.find((f) => f.endsWith('.css'));
+            const heroAvif = assetFiles.find((f) => f.startsWith('hero_water_restoration_') && f.endsWith('.avif'));
+            const cssContent = cssFile ? fs.readFileSync(path.resolve(assetsDir, cssFile), 'utf8') : '';
+
+            const inlineHtml = (dir: string): void => {
+              for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+                const fullPath = path.join(dir, entry.name);
+                if (entry.isDirectory()) {
+                  inlineHtml(fullPath);
+                } else if (entry.name.endsWith('.html')) {
+                  let html = fs.readFileSync(fullPath, 'utf8');
+                  if (cssFile && cssContent) {
+                    const linkRe = new RegExp(`<link\\s+rel="stylesheet"[^>]*href="/assets/${cssFile.replace(/\./g, '\\.')}"[^>]*>`);
+                    html = html.replace(linkRe, () => `<style>${cssContent}</style>`);
+                  }
+                  if (heroAvif && fullPath === path.resolve(distDir, 'index.html')) {
+                    html = html.replace(
+                      '</head>',
+                      `  <link rel="preload" as="image" type="image/avif" href="/assets/${heroAvif}" fetchpriority="high" />\n  </head>`
+                    );
+                  }
+                  fs.writeFileSync(fullPath, html, 'utf8');
+                }
+              }
+            };
+            inlineHtml(distDir);
+          }
         },
       },
     ],

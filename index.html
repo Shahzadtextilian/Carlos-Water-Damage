@@ -41,9 +41,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=optional"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=optional"
+        rel="stylesheet"
+      />
+    </noscript>
     <link rel="stylesheet" href="/src/styles/site.css" />
 
     <script type="application/ld+json">
@@ -371,7 +379,7 @@
                 <picture class="block w-full h-full">
                   <source srcset="/src/assets/images/hero_water_restoration_1796401341028.avif" type="image/avif" />
                   <source srcset="/src/assets/images/hero_water_restoration_1796401341028.webp" type="image/webp" />
-                  <img src="/src/assets/images/hero_water_restoration_1796401341028.webp" alt="Commercial blue air movers and an industrial dehumidifier drying hardwood flooring inside a residential living room" width="1280" height="720" referrerpolicy="no-referrer" class="h-full w-full object-cover aspect-[16/10] lg:aspect-auto" decoding="async" fetchpriority="high" />
+                  <img src="/src/assets/images/hero_water_restoration_1796401341028.webp" alt="Commercial blue air movers and an industrial dehumidifier drying hardwood flooring inside a residential living room" width="960" height="536" referrerpolicy="no-referrer" class="h-full w-full object-cover aspect-[960/536] lg:aspect-auto" decoding="async" fetchpriority="high" />
                 </picture>
               </figure>
             </div>
@@ -751,7 +759,7 @@
                 <picture class="block w-full h-full">
                   <source srcset="/src/assets/images/san_carlos_neighborhood_homes_1796408268277.avif" type="image/avif" />
                   <source srcset="/src/assets/images/san_carlos_neighborhood_homes_1796408268277.webp" type="image/webp" />
-                  <img src="/src/assets/images/san_carlos_neighborhood_homes_1796408268277.webp" alt="Sunlit California Peninsula craftsman and stucco homes along a tree-lined residential street in San Carlos" width="1280" height="720" loading="lazy" referrerpolicy="no-referrer" class="w-full h-auto object-cover aspect-[16/9]" decoding="async" />
+                  <img src="/src/assets/images/san_carlos_neighborhood_homes_1796408268277.webp" alt="Sunlit California Peninsula craftsman and stucco homes along a tree-lined residential street in San Carlos" width="860" height="480" loading="lazy" referrerpolicy="no-referrer" class="w-full h-auto object-cover aspect-[860/480]" decoding="async" />
                 </picture>
               </figure>
             </div>
@@ -778,7 +786,7 @@
               height="450"
               class="w-full h-[340px] sm:h-[400px] border-0 block"
               allowfullscreen=""
-              loading="eager"
+              loading="lazy"
               referrerpolicy="strict-origin-when-cross-origin"
             ></iframe>
           </div>
