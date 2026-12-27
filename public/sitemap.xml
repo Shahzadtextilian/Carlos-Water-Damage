@@ -123,9 +123,19 @@
   </url>
   <url>
     <loc>https://www.waterdamagerestorationsancarlos.com/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.waterdamagerestorationsancarlos.com/blog/water-damage-restoration-cost-san-carlos/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.waterdamagerestorationsancarlos.com/src/assets/images/service_water_extraction_1796401340097.jpg</image:loc>
+      <image:title>Water Damage Restoration Cost Guide for San Carlos, CA</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.waterdamagerestorationsancarlos.com/blog/first-60-minutes-after-water-damage/</loc>

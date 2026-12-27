@@ -53,6 +53,7 @@ export default defineConfig(() => {
           blogWaterCategories: path.resolve(__dirname, 'blog/water-damage-categories-explained/index.html'),
           blogStructuralDrying: path.resolve(__dirname, 'blog/structural-drying-vs-running-household-fans/index.html'),
           blogWinterRainSanCarlos: path.resolve(__dirname, 'blog/preventing-winter-rain-crawlspace-water-damage-san-carlos/index.html'),
+          blogCostGuide: path.resolve(__dirname, 'blog/water-damage-restoration-cost-san-carlos/index.html'),
           notFound: path.resolve(__dirname, '404.html'),
         },
       },
